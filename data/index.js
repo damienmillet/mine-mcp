@@ -95,6 +95,10 @@ import commands263 from "./versions/26.3/commands.json" with { type: "json" };
 import registries263 from "./versions/26.3/registries.json" with { type: "json" };
 import version263 from "./versions/26.3/version.json" with { type: "json" };
 import meta263 from "./versions/26.3/meta.json" with { type: "json" };
+import commands2641 from "./versions/26.4.1/commands.json" with { type: "json" };
+import registries2641 from "./versions/26.4.1/registries.json" with { type: "json" };
+import version2641 from "./versions/26.4.1/version.json" with { type: "json" };
+import meta2641 from "./versions/26.4.1/meta.json" with { type: "json" };
 import manifestCache from "./manifest-cache.json" with { type: "json" };
 
 export const dataIndex = {
@@ -123,6 +127,7 @@ export const dataIndex = {
     "26.1.2": { commands: commands2612, registries: registries2612, version: version2612, meta: meta2612 },
     "26.2": { commands: commands262, registries: registries262, version: version262, meta: meta262 },
     "26.3": { commands: commands263, registries: registries263, version: version263, meta: meta263 },
+    "26.4.1": { commands: commands2641, registries: registries2641, version: version2641, meta: meta2641 },
   },
 };
 
